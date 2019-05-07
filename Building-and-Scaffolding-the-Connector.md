@@ -20,7 +20,7 @@ This bootstraps and auto-generates a few classes needed for a MuleSoft Connector
 
 The important classes that get generated are: 
 
-* MarkLogicConnectionProvider: class exists to manage the connections to MarkLogic.  Works in conjunction with the MarkLogicConnection class.
+* MarkLogicConnectionProvider: class exists to manage the connections to MarkLogic.  Works in conjunction with the MarkLogicConnection class. Supports digest, basic, and certificate authentication.
 * MarkLogicOperations: class defines all operations to/from MarkLogic.  Individual methods in this class become callable within Mule flows.
 * MarkLogicConfiguration: class used to define all configurations and parameterization used in connections.
 * MarkLogicOperationsTestCase: class used to define tests. Works in conjunction with *src/test/resources/test-mule-config.xml*.
@@ -45,6 +45,12 @@ Operations include:
 
 * importDocs
   *  Used by Mule flows to ingest JSON, XML, text, or binary content into MarkLogic. Returns a DMSDK jobID.
+
+* queryDocs
+  *  Used by Mule flows to query JSON, XML, text, or binary content, for downstream flow processing.
+
+* delete Docs
+  *  Used by Mule flows to query JSON, XML, text, or binary content, for deletion on the MarkLogic Server, via [DMSDK DeleteListener](https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/DeleteListener.html).
 
 * getJobReport
   * Automatically fetches the current running DMSDK jobID to return a JSON object that reports the current job ID status.  This will return a JSON object based on the contents of a <a href="https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/JobReport.html">DMSDK JobReport</a>.
