@@ -1,6 +1,8 @@
 ### Generating the Skeletal Code ###
 
-*N.B.: Scaffolding new Connector code is probably not necessary unless you're starting from scratch. If not, skip below to "Building the Code".*
+*N.B. #1: Building and/or scaffolding the code isn't necessary if you just wish to work with the latest version of the Connector, [which is available on the Anypoint Exchange](https://www.anypoint.mulesoft.com/exchange/com.marklogic/marklogic-mule-connector/).*
+
+*N.B. #2: Scaffolding new Connector code is probably not necessary unless you're starting from scratch. If not, skip below to "Building the Code".*
 
 The skeleton of the Connector code comes from scaffolding from a Maven archetype:
 
@@ -27,7 +29,9 @@ The important classes that get generated are:
 
 ### Building the Code ###
 
-Once your classes and operations are defined, build and test with `mvn -X clean install`.  In order for the tests to succeed, populate *src/test/resources/automation-credentials.properties* with your username, password, and MarkLogic host details.  If you wish to skip testing, run `mvn -X clean install -DskipTests`.
+*Reminder: Building the code isn't necessary if you just wish to work with the latest version of the Connector, [which is available on the Anypoint Exchange](https://www.anypoint.mulesoft.com/exchange/com.marklogic/marklogic-mule-connector/).*
+
+Whether you've cloned the latest code from the development branch of the repository, or you've scaffolded your own, once your classes and operations are defined, build and test with `mvn -X clean install`.  In order for the tests to succeed, populate *src/test/resources/automation-credentials.properties* with your username, password, and MarkLogic host details.  If you wish to skip testing, run `mvn -X clean install -DskipTests`.
 
 Successful JAR file builds of the Connector, including generated HTML documentation for the Connector, are placed into the *target/* directory.
 
