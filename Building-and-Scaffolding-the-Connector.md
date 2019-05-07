@@ -2,7 +2,7 @@
 
 *N.B. #1: Building and/or scaffolding the code isn't necessary if you just wish to work with the latest version of the Connector, [which is available on the Anypoint Exchange](https://www.anypoint.mulesoft.com/exchange/com.marklogic/marklogic-mule-connector/).*
 
-*N.B. #2: Scaffolding new Connector code is probably not necessary unless you're starting from scratch. If not, skip below to "Building the Code".*
+*N.B. #2: Scaffolding new Connector code is probably not necessary unless you're starting from scratch. If you wish to contribute to the project repository based on existing code, skip below to "Building the Code".*
 
 The skeleton of the Connector code comes from scaffolding from a Maven archetype:
 
