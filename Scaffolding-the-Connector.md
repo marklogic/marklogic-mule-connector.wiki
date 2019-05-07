@@ -1,4 +1,4 @@
-# Building the Connector #
+### Generating the Skeletal Code ###
 
 *N.B.: Scaffolding new Connector code is probably not necessary unless you're starting from scratch. If not, feel free to skip to "Using the Connector".*
 
