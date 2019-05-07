@@ -1,6 +1,6 @@
 ### Generating the Skeletal Code ###
 
-*N.B.: Scaffolding new Connector code is probably not necessary unless you're starting from scratch. If not, feel free to skip to "Using the Connector".*
+*N.B.: Scaffolding new Connector code is probably not necessary unless you're starting from scratch. If not, skip below to "Building the Code".*
 
 The skeleton of the Connector code comes from scaffolding from a Maven archetype:
 
