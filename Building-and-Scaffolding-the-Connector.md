@@ -16,7 +16,7 @@ mvn archetype:generate
   -Dpackage=com.marklogic.mule.extension.connector
   -DextensionName=MarkLogicConnector
 ```
-This bootstraps and auto-generates a few classes needed for a Mulesoft Connector.  It also provides a few test classes, which use Surefire for reporting.
+This bootstraps and auto-generates a few classes needed for a MuleSoft Connector.  It also provides a few test classes, which use Surefire for reporting.
 
 The important classes that get generated are: 
 
@@ -25,27 +25,31 @@ The important classes that get generated are:
 * MarkLogicConfiguration: class used to define all configurations and parameterization used in connections.
 * MarkLogicOperationsTestCase: class used to define tests. Works in conjunction with *src/test/resources/test-mule-config.xml*.
 
-Once your classes are defined, build and test with `mvn -X clean install`.  In order for the tests to succeed, populate *src/test/resources/automation-credentials.properties* with your username, password, and MarkLogic host details.  If you wish to skip testing, run `mvn -X clean install -DskipTests`.
+### Building the Code ###
+
+Once your classes and operations are defined, build and test with `mvn -X clean install`.  In order for the tests to succeed, populate *src/test/resources/automation-credentials.properties* with your username, password, and MarkLogic host details.  If you wish to skip testing, run `mvn -X clean install -DskipTests`.
 
 Successful JAR file builds of the Connector, including generated HTML documentation for the Connector, are placed into the *target/* directory.
 
 ### Tests ###
 
-Surefire tests defined in MarkLogicOperationsTestCase and test-mule-config.xml will run during the Maven build and install process.  If tests fail, Surfire produces plain text and XML report outputs in the *target/* directory.
+Surefire tests defined in MarkLogicOperationsTestCase and test-mule-config.xml will run during the Maven build and install process.  If tests fail, Surefire produces plain text and XML report outputs in the *target/* directory.
 
 There is a simple test of static JSON content for each defined operation.
 
 ### Operations ###
 
-Current operations include:
+See the current <a href="../tree/master/apidocs/">API docs</a> for a detailed list of current operations and parameters.
+
+Operations include:
 
 * importDocs
   *  Used by Mule flows to ingest JSON, XML, text, or binary content into MarkLogic. Returns a DMSDK jobID.
-  * See "importDocs Operation Parameters" below for more details.
-* getJobReport
-  * Automatically fetches the current running DMSDK jobID to return a JSON object that reports the current job ID status.  This will return a JSON object based on the contents of a <a href="https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/JobReport.html">DMSDK JobReport</a>.  Prior to the end of the batch, the JSON object report simply echoes the jobID.
-  * * See "getJobReport Operation Parameters" below for more details.
-* retrieveInfo
-  *  Simply echoes back Mule to MarkLogic connection information.
 
-For each operation in the project, there are <a href="../tree/master/examples/">example flows</a> with documentation included.  Also included is a guide on how to build your first empty flow.
+* getJobReport
+  * Automatically fetches the current running DMSDK jobID to return a JSON object that reports the current job ID status.  This will return a JSON object based on the contents of a <a href="https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/JobReport.html">DMSDK JobReport</a>.
+
+* retrieveInfo
+  *  Simply echoes back Mule runtime to MarkLogic connection information.
+
+For each operation in the project, there are <a href="../tree/master/examples/">example flows</a> with documentation included.
