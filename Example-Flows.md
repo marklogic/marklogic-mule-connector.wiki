@@ -12,11 +12,11 @@ You're now ready to install the Connector as a Maven dependency for your project
 
 To do this in the editor, use these screenshots as a guide, making sure to add the Connector jar as a local dependency:
 
-![Add Maven Dependency](../blob/master/images/mule-add-dependency.png)
+![Add Maven Dependency](../raw/master/images/mule-add-dependency.png)
 
 Use "Install a local dependency", and add the Connector .jar file from the *target/* directory on your filesystem.
 
-<img src="../blob/master/images/add-dependency-local.png" alt="Add local Maven Dependency"></img>
+<img src="../raw/master/images/add-dependency-local.png" alt="Add local Maven Dependency"></img>
 
 You can optionally or alternatively add this dependency as an Artifact Definition:
 
@@ -56,4 +56,4 @@ In order to run the <a href="../tree/master/examples/importDocs">example importD
 </dependency>
 ```
 
-<img src="../blob/master/images/mule-sql-dependency.png" alt="Add SQL Maven Dependency"></img>
+<img src="../raw/master/images/mule-sql-dependency.png" alt="Add SQL Maven Dependency"></img>
