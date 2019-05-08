@@ -66,6 +66,7 @@ For each operation in the project, there are <a href="Example-Flows">example flo
 |6|outputUriSuffix|Optional|.json|String|The URI suffix, used to append and concatenate to the document basename (which is passed in as a parameter on the importDocs method).|
 |7|generateOutputUriBasename|Optional|true|String (later cast to Boolean)|Inspired by MLCP -generate_uri. Creates a document basename based on a UUID, to be combined with the outputUriPrefix and outputUriSuffix, if populated.This is an alternative to having to pass in a basename parameter on the importDocs method.|
 |8|basenameUri|Optional|null|String|The file basename to be used for persistence in MarkLogic, usually derived from a value from within the payload. Different than the UUID produced from generateOutputUriBasename.|
+|9|temporalCollection|Optional|null|String|The temporal collection URI to be used for bitemporal peristence in MarkLogic.|
 
 ### getJobReport Operation Parameters ###
 
