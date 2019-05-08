@@ -21,6 +21,10 @@ Operations include:
 * retrieveInfo
   *  Simply echoes back Mule runtime to MarkLogic connection information.
 
+## Operation Examples ##
+
+For each operation in the project, there are <a href="Example-Flows">example flows</a> with documentation included.
+
 ### Connection Parameters ###
 
 ||Parameter|Required?|Default Value (if no value provided)|Data Type|Notes and Usage|
@@ -34,10 +38,6 @@ Operations include:
 |7|sslContext|Optional|null|String|Currently unsupported in version 1.0.0.|
 |8|kerberosExternalName|Optional|null|String|Currently unsupported in version 1.0.0.|
 |9|connectionId|Required|testConfig-223efe|String|An identifier used for the Mulesoft Connector to keep state of its connection to MarkLogic. Also set on the Connector configuration parameters (see below).|
-
-## Operation Examples ##
-
-For each operation in the project, there are <a href="Example-Flows">example flows</a> with documentation included.
 
 ### Configuration Parameters ###
 
