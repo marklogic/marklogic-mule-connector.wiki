@@ -12,7 +12,7 @@ You're now ready to install the Connector as a Maven dependency for your project
 
 To do this in the editor, use these screenshots as a guide, making sure to add the Connector jar as a local dependency:
 
-<img src="../blob/master/images/mule-add-dependency.png" alt="Add Maven Dependency"></img>
+![Add Maven Dependency](../blob/master/images/mule-add-dependency.png)
 
 Use "Install a local dependency", and add the Connector .jar file from the *target/* directory on your filesystem.
 
