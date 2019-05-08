@@ -34,9 +34,9 @@ For each operation in the project, there are <a href="Example-Flows">example flo
 |3|database|Optional|null|String|The MarkLogic database name (i.e., the string name resulting from a xdmp:database-name() call), against which operations should run. If not supplied or left as null, the database will be determined automatically by the app server port being called.e.g.: Documents, data-hub-STAGING|
 |4|username|Required|admin|String|The named user.|
 |5|password|Required|admin|String|The named user's password.|
-|6|authenticationType|Required|digest|String|Possible values are: digest, basic.|
+|6|authenticationType|Required|digest|String|Possible values are: digest, basic, certificate.|
 |7|sslContext|Optional|null|String|Currently unsupported in version 1.0.0.|
-|8|kerberosExternalName|Optional|null|String|Currently unsupported in version 1.0.0.|
+|8|kerberosExternalName|Optional|null|String|Currently unsupported.|
 |9|connectionId|Required|testConfig-223efe|String|An identifier used for the Mulesoft Connector to keep state of its connection to MarkLogic. Also set on the Connector configuration parameters (see below).|
 
 ### Configuration Parameters ###
@@ -64,7 +64,7 @@ For each operation in the project, there are <a href="Example-Flows">example flo
 |4|outputQuality|Optional|1|String (later cast to Integer)|The quality to use when persisting documents.|
 |5|outputUriPrefix|Optional|/|String|The URI prefix, used to prepend and concatenate the document basename (which is passed in as a parameter on the importDocs method).|
 |6|outputUriSuffix|Optional|.json|String|The URI suffix, used to append and concatenate to the document basename (which is passed in as a parameter on the importDocs method).|
-|7|generateOutputUriBasename|Optional|true|String (later cast to Boolean)|Inspired by MLCP -generate_uri. Creates a document basename based on a UUID, to be combined with the outputUriPrefix and outputUriSuffix, if populated.This is an alternative to having to pass in a basename parameter on the importDocs method.|
+|7|generateOutputUriBasename|Optional|true|Boolean|Inspired by MLCP -generate_uri. Creates a document basename based on a UUID, to be combined with the outputUriPrefix and outputUriSuffix, if populated.This is an alternative to having to pass in a basename parameter on the importDocs method.|
 |8|basenameUri|Optional|null|String|The file basename to be used for persistence in MarkLogic, usually derived from a value from within the payload. Different than the UUID produced from generateOutputUriBasename.|
 |9|temporalCollection|Optional|null|String|The temporal collection URI to be used for bitemporal peristence in MarkLogic.|
 
