@@ -23,4 +23,4 @@ Operations include:
 
 ## Operation Examples ##
 
-For each operation in the project, there are <a href="../ExampleFlows/">example flows</a> with documentation included.
+For each operation in the project, there are <a href="../Example-Flows/">example flows</a> with documentation included.
