@@ -35,8 +35,17 @@ Whether you've cloned the latest code from the development branch of the reposit
 
 Successful JAR file builds of the Connector, including generated HTML documentation for the Connector, are placed into the *target/* directory.
 
+Alternatively, if you don't need a JAR, but instead just wish to build the included Connector demo application, see below at "Next Steps".
+
 ### Tests ###
 
 Surefire tests defined in MarkLogicOperationsTestCase and test-mule-config.xml will run during the Maven build and install process.  If tests fail, Surefire produces plain text and XML report outputs in the *target/* directory.
 
 There is a simple test of static JSON content for each defined operation.
+
+### Next Steps ###
+
+From this point, you can either: 
+
+1. Install, build, and run the included demo flow (see the [demo README](../demo/) for more details), or...
+2. Create a new, empty flow, and import the Connector as a dependency.
