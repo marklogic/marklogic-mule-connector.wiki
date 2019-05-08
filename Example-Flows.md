@@ -28,7 +28,7 @@ You can optionally or alternatively add this dependency as an Artifact Definitio
 </dependency>
 ```
 
-*Important Note*: You may need to install additional dependencies and update the list of Maven repositories.  For example, in the MarkLogic Java API and Data Movement SDK libraries, the current okhttp-digest library version is 1.15.  Several developers working on this project have needed to additionally include 1.16 in the Mule project dependencies while using Anypoint Studio.  To find it, the JCenter repository needed adding to the pom.xml under the Mule project tree.  
+*Important Note*: For version 1.0.0, you may need to install additional dependencies and update the list of Maven repositories.  For example, in the MarkLogic Java API and Data Movement SDK libraries, the current okhttp-digest library version is 1.15.  Several developers working on this project have needed to additionally include 1.16 in the Mule project dependencies while using Anypoint Studio.  To find it, the JCenter repository needed adding to the pom.xml under the Mule project tree.  
 
 ```
 <repository>
@@ -45,15 +45,3 @@ After the repository is added, use the "Add Maven Dependency" approach as descri
   <version>1.16</version>
 </dependency>
 ``` 
-
-In order to run the <a href="../tree/master/examples/importDocs">example importDocs flows</a>, which contains functionality that retrieves data from a MySQL database, you must add a dependency for MySQL, as it is used need for use with the MuleSoft Database Connector:
-
-```
-<dependency>
-   <groupId>mysql</groupId>
-   <artifactId>mysql-connector-java</artifactId>
-   <version>5.1.44</version>
-</dependency>
-```
-
-<img src="../raw/master/images/mule-sql-dependency.png" alt="Add SQL Maven Dependency"></img>
