@@ -79,7 +79,10 @@ For each operation in the project, there are <a href="Example-Flows">example flo
     "successfulEvents": 100,
     "failedBatches": 0,
     "failedEvents": 0,
-    "jobName": "test-import"
+    "jobName": "test-import",
+    "jobStartTime": "2019-04-22T00:00:01Z",
+    "jobEndTime": "2019-04-22T00:00:11Z",
+    "jobReportTime": "2019-04-22T00:00:12Z",
    }
   ],
   "exportResults": []
