@@ -47,8 +47,4 @@ After the repository is added, use the "Add Maven Dependency" approach as descri
 ``` 
 ### Using the Connector ###
 
-In Anypoint Studio, once the Connector dependency is added, it should show up in the Mule Pallet at top right.
-  
-<img src="../raw/master/images/marklogic-palette.png" alt="Add local Maven Dependency"></img>
-
-Operations listed at right can then be clicked and dragged to the visual flow designer for integration with other components and connectors.  Once placed on the designer view, click the icon of the operation you selected, and begin configuring it on the tab below.
+See [Using the Connector](Using-the-Connector) for instructions how to use the Mule Palette to add the Connector operations to your flows.
