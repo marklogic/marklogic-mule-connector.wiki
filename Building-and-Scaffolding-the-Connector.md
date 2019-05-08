@@ -47,5 +47,7 @@ There is a simple test of static JSON content for each defined operation.
 
 From this point, you can either: 
 
-1. Install, build, and run the included demo flow (see the READMEs within <a href="../tree/master/demo/">the desired demo version</a> for more details), or...
+1. Install, build, and run the included demo flow, or...
 2. Create a new, empty flow, and import the Connector as a dependency.
+
+Instructions for both approaches are in the READMEs within <a href="../tree/master/demo/">the desired demo version</a>.
