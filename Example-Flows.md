@@ -1,6 +1,6 @@
 ## Overview ##
 
-For each operation in the project, there are [example flows](../src/tree/master/examples/) with documentation included.
+For each operation in the project, there are [example flows](../tree/master/examples/) with documentation included.
 
 ## Using the built-in examples ##
 
@@ -12,11 +12,11 @@ You're now ready to install the Connector as a Maven dependency for your project
 
 To do this in the editor, use these screenshots as a guide, making sure to add the Connector jar as a local dependency:
 
-<img src="../src/tree/master/images/mule-add-dependency.png" alt="Add Maven Dependency"></img>
+<img src="../tree/master/images/mule-add-dependency.png" alt="Add Maven Dependency"></img>
 
 Use "Install a local dependency", and add the Connector .jar file from the *target/* directory on your filesystem.
 
-<img src="../src/tree/master/images/add-dependency-local.png" alt="Add local Maven Dependency"></img>
+<img src="../tree/master/images/add-dependency-local.png" alt="Add local Maven Dependency"></img>
 
 You can optionally or alternatively add this dependency as an Artifact Definition:
 
@@ -28,7 +28,7 @@ You can optionally or alternatively add this dependency as an Artifact Definitio
 </dependency>
 ```
 
-*Important Note*: You may need to install additional dependencies and update the list of Maven repositories.  For example, in the MarkLogic Java API and Data Movement SDK libraries, the current okhttp-digest library version is 1.15.  Several developers working on this project have needed to additionally include 1.16 in the Mule project dependencies while using AnypointStudio.  To find it, the JCenter repository needed adding to the pom.xml under the Mule project tree.  
+*Important Note*: You may need to install additional dependencies and update the list of Maven repositories.  For example, in the MarkLogic Java API and Data Movement SDK libraries, the current okhttp-digest library version is 1.15.  Several developers working on this project have needed to additionally include 1.16 in the Mule project dependencies while using Anypoint Studio.  To find it, the JCenter repository needed adding to the pom.xml under the Mule project tree.  
 
 ```
 <repository>
@@ -46,7 +46,7 @@ After the repository is added, use the "Add Maven Dependency" approach as descri
 </dependency>
 ``` 
 
-In order to run the <a href="../examples/importDocs">example importDocs flows</a>, which contains functionality that retrieves data from a MySQL database, you must add a dependency for MySQL, as it is used need for use with the Mulesoft Database Connector:
+In order to run the <a href="../examples/importDocs">example importDocs flows</a>, which contains functionality that retrieves data from a MySQL database, you must add a dependency for MySQL, as it is used need for use with the MuleSoft Database Connector:
 
 ```
 <dependency>
@@ -56,4 +56,4 @@ In order to run the <a href="../examples/importDocs">example importDocs flows</a
 </dependency>
 ```
 
-<img src="../src/tree/master/images/mule-sql-dependency.png" alt="Add SQL Maven Dependency"></img>
+<img src="../tree/master/images/mule-sql-dependency.png" alt="Add SQL Maven Dependency"></img>
