@@ -1,6 +1,6 @@
 ## Overview ##
 
-For each operation in the project, there are [example flows](../examples/) with documentation included.
+For each operation in the project, there are [example flows](../src/tree/master/examples/) with documentation included.
 
 ## Using the built-in examples ##
 
@@ -12,11 +12,11 @@ You're now ready to install the Connector as a Maven dependency for your project
 
 To do this in the editor, use these screenshots as a guide, making sure to add the Connector jar as a local dependency:
 
-<img src="../images/mule-add-dependency.png" alt="Add Maven Dependency"></img>
+<img src="../src/tree/master/images/mule-add-dependency.png" alt="Add Maven Dependency"></img>
 
 Use "Install a local dependency", and add the Connector .jar file from the *target/* directory on your filesystem.
 
-<img src="../images/add-dependency-local.png" alt="Add local Maven Dependency"></img>
+<img src="../src/tree/master/images/add-dependency-local.png" alt="Add local Maven Dependency"></img>
 
 You can optionally or alternatively add this dependency as an Artifact Definition:
 
@@ -56,4 +56,4 @@ In order to run the <a href="../examples/importDocs">example importDocs flows</a
 </dependency>
 ```
 
-<img src="../images/mule-sql-dependency.png" alt="Add SQL Maven Dependency"></img>
+<img src="../src/tree/master/images/mule-sql-dependency.png" alt="Add SQL Maven Dependency"></img>
