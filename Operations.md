@@ -1,6 +1,6 @@
 ## Operation Documentation ##
 
-See the current <a href="../tree/master/apidocs/">generated API docs</a> for a detailed list of operations and parameters.
+See the current <a href="../tree/master/doc/technical-reference/">generated API docs</a> for a detailed list of operations and parameters.
 
 ## Included Operations ##
 
