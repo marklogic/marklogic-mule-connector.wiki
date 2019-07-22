@@ -2,7 +2,7 @@
 
 Once the Connector is added (whether through the [Anypoint Exchange](https://www.mulesoft.com/exchange/com.marklogic/marklogic-mule-connector/1.1.0/), or via source and dependency), the Connector module and its operations become available for use.
 
-In Anypoint Studio, the module will appear in the Mule Pallette at top right, as depicted below. 
+In Anypoint Studio, the module will appear in the Mule Palette at top right, as depicted below. 
   
 <img src="../raw/master/images/marklogic-palette.png" alt="Add local Maven Dependency"></img>
 
