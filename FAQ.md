@@ -11,3 +11,6 @@ Make sure you have updated the values for the automation-credentials.properties 
 
 ## I made changes to the Connector but I do not see them reflected in AnyPoint Studio
 Update the version of the connector in the connectors pom.xml file. Then update the pom.xml file of your MuleSoft project to ask specifically for the version with the version number you updated. AnyPoint Studio seems to sometimes pull the connector jar from a repo even when that jar is replaced locally in the maven repository.
+
+## Do you have a good reference/tutorial for developing a MuleSoft Connector?
+[https://docs.mulesoft.com/connector-devkit/3.9/](https://docs.mulesoft.com/connector-devkit/3.9/) 
