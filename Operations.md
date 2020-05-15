@@ -7,25 +7,30 @@ See the current <a href="../tree/master/doc/technical-reference/">generated API 
 Operations include:
 
 * importDocs
-  *  Used by Mule flows to ingest JSON, XML, text, or binary content into MarkLogic. Returns a DMSDK jobID.
+  *  Used by Mule flows to ingest JSON, XML, text, or binary content into MarkLogic. Returns a JSON string representing a DMSDK jobID.
 
 * queryDocs
-  *  Used by Mule flows to query JSON, XML, text, or binary content, for downstream flow processing.
+  *  Used by Mule flows to synchronously query JSON, XML, text, or binary content, for downstream flow processing. No consistent snapshot, point-in-time capabilities exist here. If that is needed, use exportDocs. Returns documents from the database as persisted in MarkLogic.
+
+* exportDocs
+  *  Used by Mule flows to asynchronously query JSON, XML, text, or binary content, for downstream flow processing, via DMSDK. Consistent snapshot capability exists here. Returns documents from the database as persisted in MarkLogic.
 
 * deleteDocs
-  *  Used by Mule flows to query JSON, XML, text, or binary content, for deletion on the MarkLogic Server, via [DMSDK DeleteListener](https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/DeleteListener.html).
+  *  Used by Mule flows to query JSON, XML, text, or binary content, for deletion on the MarkLogic Server, via [DMSDK DeleteListener](https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/DeleteListener.html). Returns a JSON object showing the number of documents deleted.
 
 * getJobReport
-  * Automatically fetches the current running DMSDK jobID to return a JSON object that reports the current job ID status.  This will return a JSON object based on the contents of a <a href="https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/JobReport.html">DMSDK JobReport</a>.
+  * Automatically fetches the current running DMSDK jobID to return a JSON object that reports the current job ID status.  Returns a JSON object based on the contents of a <a href="https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/JobReport.html">DMSDK JobReport</a>.
 
 * retrieveInfo
   *  Simply echoes back Mule runtime to MarkLogic connection information.
 
 ## Operation Examples ##
 
-For each operation in the project, there are <a href="Example-Flows">example flows</a> with documentation included.
+For most operations in the project, there are <a href="Example-Flows">example flows</a> with documentation included.
 
 ### Connection Parameters ###
+
+Refer to the <a href="../../doc/technical-reference/marklogic-documentation.adoc">Technical Reference</a> as the canonical source for the inputs, outputs, and parameters for each operation.
 
 ||Parameter|Required?|Default Value (if no value provided)|Data Type|Notes and Usage|
 |--- |--- |--- |--- |--- |--- |
