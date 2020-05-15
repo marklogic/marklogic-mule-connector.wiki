@@ -27,7 +27,7 @@ Operations include:
 
 ## Operation Examples ##
 
-For most operations in the project, there are <a href="../Example-Flows">example flows</a> with documentation included.
+For most operations in the Connector, there are <a href="../Example-Flows">example flows</a> with documentation included.
 
 ### Connection Parameters ###
 
