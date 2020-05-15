@@ -17,7 +17,7 @@ If you experience an issue not related to the automation credentials usage, plea
 ## I'm a developer making changes to the Connector, but I do not see them reflected in Anypoint Studio.
 The best rule of thumb when actively developing on the connector is to provide an incremental, "one up" snapshot pom.xml `<version>` change on the project before your Maven build.  For example, instead of the default `1.1.1`, use `1.1.1-SNAPSHOT-1`. For each subsequent change, increment the `-1` to `-2`, etc.  
 
-Then, after a successful Maven build, update the version of the connector in your Mule application pom.xml dependency.  Specifying the incremented version pull the connector jar from your Maven repository.
+Then, after a successful Maven build, update the version of the connector in your Mule application pom.xml dependency.  Specifying the incremented version pulls the connector jar from your Maven repository.
 
 ## Do you have a good reference/tutorial for developing a MuleSoft Connector? Or for finding info to help troubleshoot Mule applications in general?
 There are several good developer-centric blogs covering how to get started, and it's even covered here in the Wiki under <a href="../Building-and-Scaffolding-the-Connector">Building and Scaffolding the Connector</a>.
