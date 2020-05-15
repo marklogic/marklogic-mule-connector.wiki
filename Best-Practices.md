@@ -22,3 +22,10 @@ As of release 1.1.1, we're documenting best practices to help ease the learning 
 * For JSON, Text, or binary documents:
   * Use Set Payload to prepare the payload with a MIME type and a character encoding.
 
+## Use Mule Batch Processing
+
+* We recommend using <a href="https://docs.mulesoft.com/mule-runtime/4.3/batch-processing-concept">MuleSoft's built-in batch processing</a>, which not only achieves roughly the same threading, batching, etc. available in DMSDK, but also processes job reports in a similar way. 
+
+Most of the the MarkLogic Connector operations are built atop DMSDK, so there's no escaping usage of DMSDK batching.  However, it works well in tandem with Mule batch processing, provided you keep the batch size and thread counts the same.  You can manage this by setting those as constants in `automation-credentials.properties` so that both the MarkLogic Connection configuration and the Mule Batch configuration can leverage them. 
+
+See the <a href="/marklogic-community/marklogic-mule-connector/tree/master/examples/importDocs/batch">importDocs batch flow</a> for example usage.
