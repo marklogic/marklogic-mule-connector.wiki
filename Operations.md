@@ -1,6 +1,6 @@
 ## Operation Documentation ##
 
-See the current <a href="../tree/master/doc/technical-reference/">generated API docs</a> for a detailed list of operations and parameters.
+See the current <a href="../tree/master/doc/technical-reference/">Technical Reference</a> generated API docs for a detailed list of operations and parameters.  Refer to those as the canonical source for the inputs, outputs, and parameters for each operation, as this page is more for an easier-to-read overview.
 
 ## Included Operations ##
 
@@ -20,18 +20,16 @@ Operations include:
 
 * getJobReport (deprecated as of version 1.1.1)
   * Automatically fetches the current running DMSDK jobID to return a JSON object that reports the current job ID status.  Returns a JSON object based on the contents of a <a href="https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/JobReport.html">DMSDK JobReport</a>.
-  *  Deprecation note: as a <a href="../Best-Practices">best practice</a>, it is instead recommended to use <a href="https://docs.mulesoft.com/mule-runtime/4.3/batch-processing-concept">MuleSoft's built-in batch processing</a>, which processes job reports in a similar way to DMSDK. See the <a href="../../examples/importDocs/batch">importDocs batch example</a> for example usage.
+  *  Deprecation note: as a <a href="../Best-Practices">best practice</a>, it is instead recommended to use <a href="https://docs.mulesoft.com/mule-runtime/4.3/batch-processing-concept">MuleSoft's built-in batch processing</a>, which processes job reports in a similar way to DMSDK. See the <a href="/marklogic-community/marklogic-mule-connector/tree/master/examples/importDocs/batch">importDocs batch flow</a> for example usage.
 
 * retrieveInfo
   *  Simply echoes back Mule runtime to MarkLogic connection information.
 
 ## Operation Examples ##
 
-For most operations in the project, there are <a href="Example-Flows">example flows</a> with documentation included.
+For most operations in the project, there are <a href="../Example-Flows">example flows</a> with documentation included.
 
 ### Connection Parameters ###
-
-Refer to the <a href="../../doc/technical-reference/marklogic-documentation.adoc">Technical Reference</a> as the canonical source for the inputs, outputs, and parameters for each operation.
 
 ||Parameter|Required?|Default Value (if no value provided)|Data Type|Notes and Usage|
 |--- |--- |--- |--- |--- |--- |
