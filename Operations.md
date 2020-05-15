@@ -18,8 +18,9 @@ Operations include:
 * deleteDocs
   *  Used by Mule flows to query JSON, XML, text, or binary content, for deletion on the MarkLogic Server, via [DMSDK DeleteListener](https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/DeleteListener.html). Returns a JSON object showing the number of documents deleted.
 
-* getJobReport
+* getJobReport (deprecated as of version 1.1.1)
   * Automatically fetches the current running DMSDK jobID to return a JSON object that reports the current job ID status.  Returns a JSON object based on the contents of a <a href="https://docs.marklogic.com/javadoc/client/com/marklogic/client/datamovement/JobReport.html">DMSDK JobReport</a>.
+  *  Deprecation note: as a <a href="../Best-Practices">best practice</a>, it is instead recommended to use <a href="https://docs.mulesoft.com/mule-runtime/4.3/batch-processing-concept">MuleSoft's built-in batch processing</a>, which processes job reports in a similar way to DMSDK. See the <a href="../../examples/importDocs/batch">importDocs batch example</a> for example usage.
 
 * retrieveInfo
   *  Simply echoes back Mule runtime to MarkLogic connection information.
