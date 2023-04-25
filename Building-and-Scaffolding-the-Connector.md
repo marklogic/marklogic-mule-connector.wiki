@@ -11,7 +11,7 @@ mvn archetype:generate
   -DarchetypeCatalog=http://repository.mulesoft.org/releases/
   -DarchetypeGroupId=org.mule.extensions
   -DarchetypeArtifactId=mule-extensions-archetype
-  -DarchetypeVersion=1.1.0
+  -DarchetypeVersion=1.2.0
   -DgroupId=com.marklogic
   -DartifactId=marklogic-mule-connector
   -Dversion=1.0.0
